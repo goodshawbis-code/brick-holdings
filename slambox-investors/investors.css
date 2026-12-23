@@ -1,0 +1,34 @@
+
+    /* Founding venue investor presentation */
+    .investor-quick-link { position:relative; z-index:1; display:inline-block; padding:12px 24px; border:1px solid var(--red); color:var(--white); font-weight:700; }
+    .slambox-investors { max-width:1160px; scroll-margin-top:24px; border-top:1px solid #393939; }
+    .slambox-investors p { color:#c9c9cf; font-size:1rem; margin:0 0 20px; max-width:960px; }
+    .slambox-investors .investor-eyebrow { color:#ff7575; text-transform:uppercase; letter-spacing:2px; font-size:.875rem; }
+    .slambox-investors .investor-lead { color:#fff; font-size:1.25rem; }
+    .slambox-investors h3 { font-family:var(--font-display); font-size:clamp(1.8rem,4vw,2.5rem); letter-spacing:1px; margin:44px 0 16px; }
+    .slambox-investors h4 { font-size:1.15rem; margin:0 0 12px; }
+    .slambox-investors video { display:block; width:100%; aspect-ratio:16/9; background:#000; }
+    .slambox-investors .investor-caption { font-size:.875rem; color:#b5b5be; margin-top:14px; }
+    .slambox-investors .investor-controls { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin:20px 0; }
+    .slambox-investors button,.slambox-investors select { font:inherit; font-size:1rem; background:#171719; color:#fff; border:1px solid #777; border-radius:4px; padding:10px 14px; }
+    .slambox-investors button { cursor:pointer; }
+    .slambox-investors button:disabled { opacity:.45; cursor:default; }
+    .slambox-investors select { flex:1; min-width:0; max-width:620px; }
+    .slambox-investors label { font-size:1rem; }
+    .slambox-investors input { width:18px; height:18px; vertical-align:middle; margin-right:6px; }
+    .slambox-investors .investor-slide { margin:0 0 24px; }
+    .slambox-investors .investor-slide img { width:100%; height:auto; background:#101012; border:1px solid #393939; }
+    .slambox-investors figcaption { padding:20px 0; }
+    .slambox-investors details { margin:14px 0; }
+    .slambox-investors summary { cursor:pointer; font-weight:600; padding:8px 0; }
+    .slambox-investors details p { margin:14px 0; }
+    .slambox-investors a:not(.btn-slam) { text-decoration:underline; text-underline-offset:4px; }
+    .slambox-investors a:focus-visible,.slambox-investors button:focus-visible,.slambox-investors select:focus-visible,.slambox-investors summary:focus-visible,.slambox-investors input:focus-visible,.slambox-investors .investor-table-scroll:focus-visible { outline:3px solid #ff7575; outline-offset:4px; }
+    .slambox-investors .investor-table-scroll { overflow-x:auto; margin:24px 0; }
+    .slambox-investors table { border-collapse:collapse; width:100%; min-width:560px; font-size:1rem; }
+    .slambox-investors caption { text-align:left; font-weight:700; margin-bottom:14px; }
+    .slambox-investors th,.slambox-investors td { text-align:left; vertical-align:top; padding:16px 12px; border-bottom:1px solid #444; }
+    .slambox-investors thead th { color:#ff8f8f; }
+    .slambox-investors .investor-assumptions { border-top:1px solid #444; border-bottom:1px solid #444; padding:12px 0; }
+    @media(max-width:600px) { .slambox-investors .investor-controls { display:grid; grid-template-columns:1fr 1fr; gap:8px; } .slambox-investors .investor-controls label { grid-column:1 / -1; order:-2; } .slambox-investors select { grid-column:1 / -1; order:-1; width:100%; max-width:none; } }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
